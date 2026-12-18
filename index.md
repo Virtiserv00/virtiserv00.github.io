@@ -7,6 +7,13 @@ mathjax: true
 
 ---
 
+[@CiTYOFLOSANGELES MAyor Raman @la-county-isd `TRYThiSMAP`COUNCiL! @eosdis-nasa @blackgirlscode @hulu @disney  search.earthdata.nasa.gov/search/granules?p=C2408009906-LPCLOUD&pg](https://search.earthdata.nasa.gov/search/granules?p=C2408009906-LPCLOUD&pg[0][v]=f&pg[0][gsk]=-start_date&g=G4221131205-LPCLOUD&q=emit&sb[0]=-118.4327%2C33.63192%2C-118.0998%2C33.86908&lat=33.82046125&long=-118.51147832104121&zoom=9.105209732727399)
+[@raytheonbbn](https://www.rtx.com/news/media-resources#gdpr) 
+
+<img  alt="EMIT_L1B_RAD_001_20260615T203704_2616613_011" src="https://github.com/user-attachments/assets/cfa584d8-9c06-4d09-a518-e80d889cd5ac" />
+
+<img  alt="image" src="https://github.com/user-attachments/assets/ff06cd92-1245-4ed9-b482-800d584a3a1b" />
+
 [https://hirise-pds.lpl.arizona.edu/PDS/CATALOG/MISSION.CAT @nasa-pds @cityoflosangeles re: dataangels](https://hirise-pds.lpl.arizona.edu/PDS/CATALOG/MISSION.CAT) //// @blackgirlscode @disney [@deptofwar  planetarydata.jpl.nasa.gov/img/data/juno/JNOSRU_0001/CATALOG/MISSION.CAT](https://planetarydata.jpl.nasa.gov/img/data/juno/JNOSRU_0001/CATALOG/MISSION.CAT)
 
 <img  alt="image" src="https://github.com/user-attachments/assets/f5bb934c-0f54-4391-a47b-b861afc6ebf2" />
