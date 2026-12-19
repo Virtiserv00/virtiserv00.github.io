@@ -8,6 +8,7 @@ mathjax: true
 ---
 
 
+<img  alt="GIOVANNI-outputMJptMOKv" src="https://github.com/user-attachments/assets/ca6cb649-1975-4db0-b153-23ce41fafd50" />
 
 
 @WHiteHOUSE @DOI-BOR @nasa-jpl hi this is a betaof a new presentation of giovanni @EOSDiS-NASA [giovanni.earthdata.nasa.gov/?type=map&bounds=-125.0000%2C25.0000%2C-67.0000%2C53.0000&startDate=2026-10-25&endDate=2026-10-31&variable=NLDAS_NOAH0125_M_2_0_TVeg](https://giovanni.earthdata.nasa.gov/?type=map&bounds=-125.0000%2C25.0000%2C-67.0000%2C53.0000&startDate=2026-10-25&endDate=2026-10-31&variable=NLDAS_NOAH0125_M_2_0_TVeg)
