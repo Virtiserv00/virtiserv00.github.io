@@ -7,6 +7,13 @@ mathjax: true
 
 ---
 
+
+
+
+@WHiteHOUSE @DOI-BOR @nasa-jpl hi this is a betaof a new presentation of giovanni @EOSDiS-NASA [giovanni.earthdata.nasa.gov/?type=map&bounds=-125.0000%2C25.0000%2C-67.0000%2C53.0000&startDate=2026-10-25&endDate=2026-10-31&variable=NLDAS_NOAH0125_M_2_0_TVeg](https://giovanni.earthdata.nasa.gov/?type=map&bounds=-125.0000%2C25.0000%2C-67.0000%2C53.0000&startDate=2026-10-25&endDate=2026-10-31&variable=NLDAS_NOAH0125_M_2_0_TVeg)
+<img   alt="image" src="https://github.com/user-attachments/assets/cb162979-ea94-46aa-8595-3fb5e8522c23" />
+
+
 [@CiTYOFLOSANGELES MAyor Raman @la-county-isd `TRYThiSMAP`COUNCiL! @eosdis-nasa @blackgirlscode @hulu @disney  search.earthdata.nasa.gov/search/granules?p=C2408009906-LPCLOUD&pg](https://search.earthdata.nasa.gov/search/granules?p=C2408009906-LPCLOUD&pg[0][v]=f&pg[0][gsk]=-start_date&g=G4221131205-LPCLOUD&q=emit&sb[0]=-118.4327%2C33.63192%2C-118.0998%2C33.86908&lat=33.82046125&long=-118.51147832104121&zoom=9.105209732727399)
 [@raytheonbbn](https://www.rtx.com/news/media-resources#gdpr) 
 
